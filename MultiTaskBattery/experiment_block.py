@@ -193,7 +193,7 @@ class Experiment:
         inputDlg = gui.Dlg(title = f"{self.exp_name}")
         inputDlg.addField('Enter Subject id (str):',initial = self.subj_id)      # run number (int)
         inputDlg.addField('Enter Run Number (int):',initial = self.run_number+1)      # run number (int)
-        inputDlg.addField('Wait for TTL pulse?', initial = True) # a checkbox for ttl pulse (set it true for scanning)
+        inputDlg.addField('Wait for TTL pulse?', initial = getattr(self.const, 'wait_ttl_default', True)) # a checkbox for ttl pulse (set it true for scanning)
 
         inputDlg.show()
 

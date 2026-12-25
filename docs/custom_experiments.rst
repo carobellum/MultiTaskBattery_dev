@@ -87,6 +87,11 @@ defaults are used.
      - ``'t'``
      - Key the scanner trigger (TTL) arrives as, or a list of keys that all
        count (e.g. ``['t', '5']`` for a trigger box that can send either).
+   * - ``wait_ttl_default``
+     - ``True``
+     - Whether "Wait for TTL pulse?" is ticked when the run-info dialog opens.
+       Set it to ``False`` if the task starts the run itself and sends the
+       triggers (MEG, OPM).
    * - ``quit_key``
      - ``'escape'``
      - Key that closes the window and quits the experiment at any point once
